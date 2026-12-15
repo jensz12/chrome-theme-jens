@@ -1,10 +1,10 @@
 {
-	"version": "2.0.0",
+	"version": "2.1.0",
 	"manifest_version": 3,
 	"name": "Jens' Tema",
 	"short_name": "<3",
 	"description": "Kærlighed",
-	"homepage_url": "http://jensz12.com",
+	"homepage_url": "https://jensz12.com",
 	"author": "Jens",
 	"minimum_chrome_version": "88",
 	"icons": {
@@ -17,62 +17,28 @@
 		"images": {
 			"theme_ntp_background": "images/theme_ntp_background.png",
 			"theme_frame": "images/theme_frame.png",
-			"theme_frame_overlay": "images/theme_frame.png",
 			"theme_toolbar": "images/theme_toolbar.png",
 			"theme_tab_background": "images/theme_tab_background.png",
 			"theme_ntp_attribution": "images/theme_ntp_attribution.png"
 		},
 		"colors": {
-			"tab_text": [
-				255,
-				255,
-				255
-			],
-			"tab_background_text": [
-				255,
-				255,
-				255
-			],
-			"bookmark_text": [
-				255,
-				255,
-				255
-			],
-			"frame": [
-				0,
-				0,
-				0
-			],
-			"ntp_text": [
-				0,
-				0,
-				0
-			],
-			"ntp_link": [
-				0,
-				0,
-				0
-			],
-			"ntp_link_underline": [
-				255,
-				255,
-				255
-			],
-			"toolbar": [
-				0,
-				0,
-				0
-			],
-			"ntp_background": [
-				255,
-				255,
-				255
-			]
+			"frame": [0, 0, 0],
+			"toolbar": [0, 0, 0],
+			"tab_text": [255, 255, 255],
+			"tab_background_text": [255, 255, 255],
+			"bookmark_text": [255, 255, 255],
+			"toolbar_text": [255, 255, 255],
+			"toolbar_button_icon": [255, 255, 255],
+			"omnibox_background": [32, 33, 36],
+			"omnibox_text": [255, 255, 255],
+			"ntp_background": [0, 0, 0],
+			"ntp_text": [255, 255, 255],
+			"ntp_link": [255, 255, 255],
+			"ntp_header": [32, 33, 36]
 		},
 		"properties": {
 			"ntp_background_repeat": "no-repeat",
-			"ntp_background_alignment": "center center",
-			"ntp_logo_alternate": 0
+			"ntp_logo_alternate": 1
 		}
 	}
 }
